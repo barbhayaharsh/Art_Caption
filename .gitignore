@@ -1,0 +1,32 @@
+
+**pycache**/
+*.pyc
+*.pyo
+*.pyd
+*.py,cover
+
+
+# Virtual Environment
+venv/
+env/
+ENV/
+
+
+my_model main/
+*.bin
+*.safetensors
+*.pt
+*.pth
+*.h5
+
+
+.vscode/
+.idea/
+
+
+# Temporary files
+*.tmp
+*.temp
+
+
+*.zip

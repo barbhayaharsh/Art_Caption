@@ -1,12 +1,6 @@
-# Art Art Caption Generator
+# Art Caption Generator
 
 An AI-powered web application that generates **art captions** from uploaded images using a fine-tuned vision-language model.
-
----
-
-## Live Demo
-
- https://piyushmodi1128-art-caption-generator.hf.space
 
 ---
 
@@ -79,7 +73,7 @@ This project uses a fine-tuned **BLIP (Bootstrapped Language Image Pretraining)*
 
 ## Author
 
-**Piyush Kumar Sahu**
+**Harsh Barbhaya**
 B.Tech AI Student
 
 ---
